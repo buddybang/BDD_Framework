@@ -1,4 +1,4 @@
-package com.tcoe.automation.core;
+package com.automation.framework.core;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;

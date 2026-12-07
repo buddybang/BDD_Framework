@@ -1,4 +1,4 @@
-package com.tcoe.automation.core;
+package com.automation.framework.core;
 
 import java.time.Duration;
 import java.util.LinkedHashMap;

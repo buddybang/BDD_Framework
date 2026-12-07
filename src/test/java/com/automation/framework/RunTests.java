@@ -1,4 +1,4 @@
-package com.tcoe.automation;
+package com.automation.framework;
 
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
@@ -17,7 +17,7 @@ import org.testng.annotations.DataProvider;
  */
 @CucumberOptions(
         features = "classpath:features",
-        glue = "com.tcoe.automation.steps",
+        glue = "com.automation.framework.steps",
         monochrome = true,
         plugin = {
                 "pretty",

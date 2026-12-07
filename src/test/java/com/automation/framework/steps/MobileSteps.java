@@ -1,6 +1,6 @@
-package com.tcoe.automation.steps;
+package com.automation.framework.steps;
 
-import com.tcoe.automation.core.Ui;
+import com.automation.framework.core.Ui;
 import io.cucumber.java.en.When;
 
 /** Steps that only make sense on a phone. All other steps work on mobile too. */

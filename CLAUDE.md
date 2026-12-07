@@ -1,4 +1,4 @@
-# TCoE Automation Framework (rebuilt 2026-12-07)
+# Automation Framework (rebuilt 2026-12-07)
 
 Plain-English BDD framework for non-automation testers: Selenium 4 + Appium java-client 10 + Cucumber 7 (TestNG runner,
 PicoContainer) + Allure (allure-cucumber7-jvm). Maven, Java 17+. The old Playwright framework was deleted; nothing of it remains.

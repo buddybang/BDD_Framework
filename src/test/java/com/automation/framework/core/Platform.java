@@ -1,4 +1,4 @@
-package com.tcoe.automation.core;
+package com.automation.framework.core;
 
 /** Where a step runs. A scenario starts on WEB, or on MOBILE when it is tagged @mobile. */
 public enum Platform {

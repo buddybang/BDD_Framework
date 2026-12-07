@@ -1,4 +1,4 @@
-package com.tcoe.automation.core;
+package com.automation.framework.core;
 
 import org.yaml.snakeyaml.LoaderOptions;
 import org.yaml.snakeyaml.constructor.SafeConstructor;

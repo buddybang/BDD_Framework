@@ -1,9 +1,9 @@
-package com.tcoe.automation.steps;
+package com.automation.framework.steps;
 
-import com.tcoe.automation.core.Platform;
-import com.tcoe.automation.core.TestContext;
-import com.tcoe.automation.core.TestData;
-import com.tcoe.automation.core.Ui;
+import com.automation.framework.core.Platform;
+import com.automation.framework.core.TestContext;
+import com.automation.framework.core.TestData;
+import com.automation.framework.core.Ui;
 import io.cucumber.datatable.DataTable;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.When;

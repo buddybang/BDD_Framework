@@ -1,8 +1,8 @@
-package com.tcoe.automation.steps;
+package com.automation.framework.steps;
 
-import com.tcoe.automation.core.Problem;
-import com.tcoe.automation.core.TestContext;
-import com.tcoe.automation.core.Ui;
+import com.automation.framework.core.Problem;
+import com.automation.framework.core.TestContext;
+import com.automation.framework.core.Ui;
 import io.cucumber.java.en.Then;
 
 /**

@@ -1,4 +1,4 @@
-package com.tcoe.automation.core;
+package com.automation.framework.core;
 
 import io.appium.java_client.AppiumDriver;
 import io.cucumber.java.Scenario;

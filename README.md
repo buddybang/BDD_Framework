@@ -1,4 +1,4 @@
-# TCoE Automation Framework
+# Automation Framework
 
 Write tests in plain English. The framework runs them in a web browser (Selenium) or on a phone
 (Appium), and shows the results in an Allure report with screenshots.
@@ -239,7 +239,7 @@ to switch. Values remembered on one side (`${reference}`) can be used on the oth
 
 ## 8. For framework maintainers
 
-All Java code is in `src/test/java/com/tcoe/automation` (about 1,900 lines, half of it comments):
+All Java code is in `src/test/java/com/automation/framework` (about 1,900 lines, half of it comments):
 
 | File | Job |
 |---|---|

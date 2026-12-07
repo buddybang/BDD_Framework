@@ -1,4 +1,4 @@
-package com.tcoe.automation.core;
+package com.automation.framework.core;
 
 /**
  * Every error the framework raises on purpose is a Problem with a plain-English message
