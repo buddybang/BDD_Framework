@@ -1,0 +1,11 @@
+# Test data of the "demo" environment. Use a value in a feature file as ${customer.username}.
+# Passwords: write ${env:NAME} and set NAME on the machine; the demo password below is fake.
+
+customer:
+  name: Aisha Khan
+  username: aisha
+  password: demo123
+
+transfer:
+  from account: Savings - 1234
+  amount: "250.00"

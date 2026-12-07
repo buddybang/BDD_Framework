@@ -1,0 +1,13 @@
+# Login screen of the mobile app (example - replace with your app's real locators).
+# Give android: and ios: when they differ; one line when the same locator works on both.
+# Mobile ways to find an element:  id=  accessibility=  text=  contains=  xpath=  class=
+#                                  uiautomator= (Android)  predicate=  classchain= (iOS)
+
+Username:
+  android: id=com.example.demobank:id/username
+  ios: accessibility=username
+Password:
+  android: id=com.example.demobank:id/password
+  ios: accessibility=password
+Sign in button: text=Sign in
+Welcome message: contains=Welcome

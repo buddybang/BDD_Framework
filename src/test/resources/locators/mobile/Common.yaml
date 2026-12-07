@@ -1,0 +1,4 @@
+# Elements found on every screen of the mobile app (tab bar, menu, sign out ...).
+
+Menu: accessibility=menu
+Sign out: text=Sign out

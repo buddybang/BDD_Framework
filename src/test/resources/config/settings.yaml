@@ -1,0 +1,52 @@
+# =====================================================================
+#  Settings for a test run.
+#  Every setting can be changed for one run without editing this file:
+#     mvn clean test -Denvironment=uat -Dbrowser=edge -Dheadless=true
+#  Passwords and keys never go here: write ${env:NAME} and set NAME on the machine.
+# =====================================================================
+
+# Which environment to test. Its URLs are in config/environments/<environment>.yaml
+# and its test data in testdata/<environment>.yaml
+environment: demo
+
+# ---------------- Web ----------------
+browser: chrome          # chrome | edge | firefox
+headless: false          # true = run without showing the browser (for build servers)
+windowSize: maximized    # maximized | 1920x1080 | 1366x768 ...
+gridUrl: ""              # empty = this machine; or a Selenium Grid address, e.g. http://grid:4444
+
+# How long a step waits for an element before it fails (seconds)
+waitSeconds: 15
+
+# ---------------- Report ----------------
+screenshots: on-failure  # on-failure | every-step
+
+# ---------------- Mobile (scenarios tagged @mobile) ----------------
+mobile:
+  platform: android                      # android | ios
+  appiumServer: http://127.0.0.1:4723    # local Appium; for BrowserStack: https://hub.browserstack.com/wd/hub
+
+  # Anything here is passed to Appium as it is (the "appium:" prefix is added for you).
+  android:
+    deviceName: Android Emulator
+    app: ""                              # path or URL of the .apk; or use appPackage + appActivity
+    appPackage: ""
+    appActivity: ""
+    noReset: true
+    newCommandTimeout: 300
+
+  ios:
+    deviceName: iPhone 15
+    platformVersion: "17.5"
+    app: ""                              # path or URL of the .app / .ipa; or use bundleId
+    bundleId: ""
+    noReset: true
+
+  # BrowserStack example (put the two values in environment variables first):
+  # android:
+  #   app: bs://<app-id>
+  #   bstack:options:
+  #     userName: ${env:BROWSERSTACK_USERNAME}
+  #     accessKey: ${env:BROWSERSTACK_ACCESS_KEY}
+  #     deviceName: Samsung Galaxy S23
+  #     osVersion: "13.0"

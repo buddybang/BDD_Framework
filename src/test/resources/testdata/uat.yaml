@@ -1,0 +1,10 @@
+# Test data of the "uat" environment. Use a value in a feature file as ${maker.username}.
+# Never write real passwords here: ${env:UAT_MAKER_PASSWORD} reads them from the machine.
+
+maker:
+  username: maker01
+  password: ${env:UAT_MAKER_PASSWORD}
+
+checker:
+  username: checker01
+  password: ${env:UAT_CHECKER_PASSWORD}

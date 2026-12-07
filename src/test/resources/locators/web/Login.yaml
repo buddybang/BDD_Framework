@@ -1,0 +1,12 @@
+# Login page of the Demo Bank.
+# Left: the name used in feature files.  Right: how to find it on the page.
+# Ways to find an element:  id=  name=  css=  xpath=  text=  contains=  link=
+# A list (lines starting with "-") gives alternatives, tried in order.
+
+Username: id=username
+Password: id=password
+Sign in button:
+  - id=login-button
+  - text=Sign in
+Error message: id=login-error
+Signing in message: contains=Signing you in

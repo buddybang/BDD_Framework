@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Application did not behave as expected (check failed)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*CHECK FAILED.*"
+  },
+  {
+    "name": "Element not found (screen changed or locator out of date)",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": "(?s).*ELEMENT NOT FOUND.*"
+  },
+  {
+    "name": "Element found but could not be used",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": "(?s).*CANNOT USE.*"
+  },
+  {
+    "name": "Setup problem (settings, locators or test data files)",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": "(?s).*SETUP PROBLEM.*"
+  },
+  {
+    "name": "Step not supported on this platform",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": "(?s).*NOT SUPPORTED.*"
+  },
+  {
+    "name": "Unexpected error (ask the framework owner)",
+    "matchedStatuses": ["broken"]
+  }
+]

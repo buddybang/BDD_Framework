@@ -1,0 +1,8 @@
+# Applications of the "demo" environment.
+# The name on the left is what feature files use:   Given I open the "Demo Bank" application
+
+web:
+  Demo Bank: demo-site/bank.html        # a small page that ships with the framework, for trying it out
+
+mobile:
+  Demo Bank App: com.example.demobank   # Android package / iOS bundle id

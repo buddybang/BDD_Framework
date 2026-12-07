@@ -1,0 +1,9 @@
+# Home page of the Demo Bank (after signing in).
+
+Welcome message: id=welcome
+From account: id=from-account
+Amount: id=amount
+I confirm the details: id=confirm
+Transfer button: id=transfer-button
+Transfer result: id=transfer-result
+Reference number: id=reference

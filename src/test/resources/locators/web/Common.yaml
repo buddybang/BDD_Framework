@@ -1,0 +1,3 @@
+# Elements found on every page (header, menu, sign out ...). Looked up when the current page does not have them.
+
+Sign out: id=logout-button

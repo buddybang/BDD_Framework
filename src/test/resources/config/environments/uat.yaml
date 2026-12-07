@@ -1,0 +1,9 @@
+# Applications of the "uat" environment. Replace the addresses with the real ones.
+# Run against it with:   mvn clean test -Denvironment=uat
+
+web:
+  Internet Banking: https://uat.example.com/ibanking
+  Back Office: https://uat.example.com/backoffice
+
+mobile:
+  Mobile Banking: com.example.mobilebanking
