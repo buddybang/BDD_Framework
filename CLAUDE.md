@@ -15,5 +15,5 @@ PicoContainer) + Allure (allure-cucumber7-jvm). Maven, Java 17+. The old Playwri
 Rules:
 - A new step goes to the README catalogue too, and must work on web and mobile (or throw `Problem.notSupported`).
 - No real passwords/keys in files: `${env:NAME}`.
-- Not a git repository yet (the old `.git` was deleted with the old framework).
+- Local git repo on `master` (first commit 69b0842, 2026-12-07), no remote yet. `.allure/` (Allure CLI downloaded by allure-maven) is git-ignored.
 - Write Java files as UTF-8 without BOM (PowerShell 5.1 `Set-Content -Encoding utf8` adds a BOM that breaks javac).
